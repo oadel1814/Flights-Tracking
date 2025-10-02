@@ -1,5 +1,7 @@
 # ✈️ Flight Radar 2024 - Real-Time Flight Tracking Pipeline
 
+<img width="1919" height="918" alt="Screenshot 2025-10-02 222745" src="https://github.com/user-attachments/assets/3ff5ec71-2d2f-4561-9fb3-fd0ffb199c75" />
+
 
 This project simulates a **real-time flight tracking system** (similar to AirRadar 2024) using a modern data engineering pipeline.  
 It generates fake flight events, streams them through Kafka, processes with Spark, stores in PostgreSQL, and visualizes with Streamlit.
